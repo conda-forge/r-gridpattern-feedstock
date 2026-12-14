@@ -1,4 +1,4 @@
-{% set version = "1.5.1" %}
+{% set version = "1.6.1" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/gridpattern_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/gridpattern/gridpattern_{{ version }}.tar.gz
-  sha256: ae7a90b2584131f3184946ac7b3bf8fecbcd57c424391929898d18c77c8cd04e
+  sha256: c1103863c38c6e07d5e91c83581675bc4008ce65243fb87408ec3bac53ac4b22
 
 build:
   number: 0
