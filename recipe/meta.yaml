@@ -3,7 +3,7 @@
 
 package:
   name: r-gridpattern
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c1103863c38c6e07d5e91c83581675bc4008ce65243fb87408ec3bac53ac4b22
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
